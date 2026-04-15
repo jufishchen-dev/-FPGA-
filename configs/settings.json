@@ -1,0 +1,14 @@
+{
+  "model_path": "hasyv2_cnn_model_strong.pth",
+  "data_dir": "data/hasyv2",
+  "topk": 3,
+  "min_area": 35,
+  "block_size": 35,
+  "c_bias": 10,
+  "close_kernel": 5,
+  "dot_area_ratio": 0.25,
+  "max_vertical_gap_ratio": 1.1999999999999995,
+  "window_width": 1280,
+  "window_height": 657,
+  "last_image_path": "D:\\My_AI_Project\\formula1.jpg"
+}

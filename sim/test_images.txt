@@ -1,0 +1,36 @@
+// Test image data (hexadecimal format)
+// This is a placeholder - replace with actual EMNIST test image data
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+// ... (784 bytes total for 28×28 image)
+
